@@ -1,0 +1,397 @@
+@import url('reset.css');
+
+body {
+    background-color: black;
+    color: #ffebcd;
+    line-height: 1.5;
+}
+
+[class*="__container"] {
+    max-width: 1300px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+.wrapper {
+    min-height: 100%;
+    overflow: clip;
+}
+
+.car__header {
+    font-size: 30px;
+}
+
+.car__inner {
+    margin: 0 auto;
+}
+
+.body-car {
+    width: 500px;
+    position: relative;
+}
+
+.body-car__item {
+    width: 500px;
+    height: 250px;
+    background-color: aliceblue;
+    border: 2px solid grey;
+}
+
+.body-car__item--1 {
+    position: relative;
+    border-top-right-radius: 42px;
+    width: 530px;
+    height: 200px;
+    border-top-right-radius: 87px;
+
+}
+
+.body-car__item--2 {
+    width: 40px;
+    transform: skew(15deg, 0deg);
+    position: relative;
+    top: -179px;
+    right: -500px;
+    height: 185px;
+    border: none;
+    z-index: 10;
+}
+
+.body-car__item--3 {
+    position: absolute;
+    top: 202px;
+    right: -320px;
+    width: 250px;
+    height: 200px;
+    border-radius: 27% 100% 0% 0% / 0% 35% 10% 0%;
+}
+
+.body-car__item--4 {
+    position: absolute;
+    top: 202px;
+    left: 0;
+    width: 571px;
+    height: 200px;
+}
+
+.body-car__item--5 {
+    background-color: black;
+    width: 100px;
+    height: 109px;
+    position: absolute;
+    top: 263px;
+    left: 71px;
+    border: none;
+    z-index: 10;
+}
+
+.body-car__item--5::before {
+    position: absolute;
+    content: "";
+    top: 18px;
+    left: 98px;
+    width: 65px;
+    height: 109px;
+    /* background-color: aliceblue; */
+    /* border: 2px solid grey; */
+    background-color: black;
+    border-radius: 0% 0% 0% 0%;
+    transform: skew(1deg, 30deg);
+}
+
+.body-car__item--5::after {
+    position: absolute;
+    content: "";
+    top: 18px;
+    left: -64px;
+    width: 65px;
+    height: 109px;
+    /* background-color: aliceblue; */
+    /* border: 2px solid grey; */
+    background-color: black;
+    border-radius: 0% 0% 0% 0%;
+    transform: skew(-1deg, -30deg);
+}
+
+.body-car__item--6 {
+    background-color: black;
+    width: 100px;
+    height: 109px;
+    position: absolute;
+    top: 263px;
+    right: -242px;
+    border: none;
+}
+
+.body-car__item--6::before {
+    position: absolute;
+    content: "";
+    top: 18px;
+    left: 98px;
+    width: 65px;
+    height: 109px;
+    /* background-color: aliceblue; */
+    /* border: 2px solid grey; */
+    background-color: black;
+    border-radius: 0% 0% 0% 0%;
+    transform: skew(1deg, 30deg);
+}
+
+.body-car__item--6::after {
+    position: absolute;
+    content: "";
+    top: 18px;
+    left: -64px;
+    width: 65px;
+    height: 109px;
+    background-color: black;
+    transform: skew(-1deg, -30deg);
+}
+
+.body-car__item--7 {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    /* border: 20px solid grey; */
+    padding: 30px;
+    background: repeating-conic-gradient(hsl(212deg 9% 80%) 0 14deg, hsl(212deg 9% 50%) 14deg 17deg) content-box, hsl(0deg 0% 20%);
+    position: absolute;
+    /* top: 0; */
+    bottom: -110px;
+    left: 20px;
+    z-index: 11;
+}
+
+.body-car__item--8 {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    /* border: 20px solid grey; */
+    padding: 30px;
+    background: repeating-conic-gradient(hsl(212deg 9% 80%) 0 14deg, hsl(212deg 9% 50%) 14deg 17deg) content-box, hsl(0deg 0% 20%);
+    position: absolute;
+    /* top: 0; */
+    bottom: -107px;
+    right: -293px;
+}
+
+.body-car__item--9 {
+    position: absolute;
+    width: 200px;
+    height: 340px;
+    top: 24px;
+    right: -29px;
+    border-top-right-radius: 90px;
+}
+
+.body-car__item--10 {
+    position: absolute;
+    width: 200px;
+    height: 340px;
+    top: 24px;
+    left: 121px;
+}
+
+.body-car__item--11 {
+    position: absolute;
+    width: 115px;
+    height: 167px;
+    top: 24px;
+    left: 0;
+    border-radius: 4px;
+}
+
+.body-car__item--11::before {
+    content: "";
+    position: absolute;
+    top: -2px;
+    width: 1px;
+    height: 169px;
+    transform: skew(-8deg);
+    background-color: #000;
+    z-index: 12;
+    left: 16px;
+}
+
+.body-car__item--12 {
+    position: absolute;
+    width: 185px;
+    height: 172px;
+    top: 31px;
+    right: 186px;
+    border-radius: 4px;
+}
+
+.body-car__item--13 {
+    position: absolute;
+    width: 185px;
+    height: 172px;
+    top: 31px;
+    right: -20px;
+    border-radius: 4px;
+}
+
+.body-car__item--13::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 17px;
+    width: 1px;
+    height: 169px;
+    transform: skew(15deg);
+    background-color: #000;
+    z-index: 12;
+}
+
+.body-car__item--14 {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    right: -319px;
+    top: 237px;
+    display: inline-block;
+    border: 30px solid transparent;
+    border-right: 30px solid orange;
+    background-color: transparent;
+    box-shadow: 122px 118px 100px 51px rgba(213, 142, 24, 1);
+}
+
+.body-car__item--15 {
+    position: absolute;
+}
+
+.body-car__item--1::before {
+    position: absolute;
+    content: "";
+    width: 487px;
+    height: 30px;
+    top: -11px;
+    left: 4px;
+    background-color: lightgray;
+    border-radius: 40% 43% 0% 0%;
+    transform: skew(60deg, 0deg);
+    border: 1px solid darkgray;
+}
+
+.body-car__item--1::after {
+    position: absolute;
+    content: "";
+    top: 9px;
+    left: -18px;
+    border-left: 4px solid darkgray;
+    width: 35px;
+    transform: skew(-8deg, 29deg);
+    height: 182px;
+    background-color: aliceblue;
+    z-index: 10;
+}
+
+.body-car__item--4::before {
+    position: absolute;
+    content: "";
+    top: -11px;
+    left: -34px;
+    border-left: 4px solid darkgray;
+    width: 35px;
+    transform: skew(0deg, 29deg);
+    height: 198px;
+    background-color: aliceblue;
+}
+
+.road-two {
+    position: relative;
+    width: 100%;
+    min-height: 200px;
+    z-index: -1;
+}
+
+.road-two::before {
+    position: absolute;
+    content: "";
+    width: 1000000px;
+    height: 250px;
+    border: 10px dashed #fff;
+    background-color: darkgray;
+    opacity: 0.6;
+    left: -500px;
+    top: -50px;
+    transform: rotateX(-55deg);
+    /* animation-name: road-move;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear; */
+}
+
+.road-two::after {
+    content: "";
+    position: absolute;
+    width: 2000000px;
+    border: 26px dashed #fff;
+    top: 35px;
+    left: -500px;
+    animation-name: road-move;
+    animation-duration: 4s;
+    animation-iteration-count: 2;
+    animation-timing-function: linear;
+    animation-delay: 7s;
+    transform: rotateX(-85deg);
+}
+
+@keyframes road-move {
+    -10% {
+        left: 0%;
+    }
+
+    100% {
+        left: -100%;
+    }
+
+}
+
+@keyframes wheel-rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes car-move {
+    -100% {
+        left: 0%;
+    }
+
+    60% {
+        left: 10%;
+    }
+
+    80% {
+        left: 60%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+
+
+.body-car__item--7,
+.body-car__item--8 {
+    animation-name: wheel-rotate;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: 6;
+}
+
+.body-car {
+    left: -200%;
+    animation-name: car-move, drive;
+    animation-duration: 16s;
+    animation-iteration-count: 1;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+
+}
